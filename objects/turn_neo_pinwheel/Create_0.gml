@@ -1,0 +1,15 @@
+event_inherited();
+opener = "Spin with me!{pause}{clear}Or don't.&I'll cut you&either way.";
+Battle_SetTurnInfo(BATTLE_TURN.TIME, 480);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_LEFT, 100);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_RIGHT, 100);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_UP, 70);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_DOWN, 70);
+angle = irandom(359);
+step = 20;
+step_max = 38;
+gap = 50;
+gap_min = 30;
+radii = [32, 72];
+slash_scale = 1.2;
+wave = 0;

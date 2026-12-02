@@ -1,0 +1,9 @@
+# GameMaker build output and caches
+output/
+cache/
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db

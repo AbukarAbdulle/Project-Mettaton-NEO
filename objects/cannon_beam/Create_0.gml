@@ -1,0 +1,15 @@
+event_inherited();
+damage = 15;
+horizontal = true;
+pos = 0;
+beam_col = 0;
+warn_t = 40;
+life = 30;
+thick = 16;
+active = false;
+moved = false;
+px = 0;
+py = 0;
+color_warn = false;
+move_speed = 0;
+from_far = false;

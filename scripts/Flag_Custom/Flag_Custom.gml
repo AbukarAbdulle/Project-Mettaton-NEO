@@ -1,0 +1,46 @@
+function Flag_Custom() {
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.NAME,"PLAYER");
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.LV,1);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.HP_MAX,20);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.HP,20);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.ITEM,-1);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.ITEM+1,-1);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.ITEM+2,-1);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.ITEM+3,-1);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.ITEM+4,-1);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.ITEM+5,-1);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.ITEM+6,-1);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.ITEM+7,-1);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.ITEM_WEAPON,-1);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.ITEM_ARMOR,-1);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.ATK,10);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.DEF,10);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.SPD,2);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.INV,40);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.BATTLE_MENU_FIGHT_OBJ,battle_menu_fight_knife);
+
+	Flag_Set(FLAG_TYPE.TEMP,FLAG_TEMP.BATTLE_ROOM_RETURN,-1);
+	Flag_Set(FLAG_TYPE.TEMP,FLAG_TEMP.TRIGGER_WARP_LANDMARK,noone);
+	Flag_Set(FLAG_TYPE.TEMP,FLAG_TEMP.TRIGGER_WARP_DIR,-1);
+
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.LV,15);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.HP_MAX,76);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.HP,76);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.ATK,28);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.DEF,3);
+	Player_SetAtkItem(17);
+	Player_SetDefItem(12);
+	Flag_Set(FLAG_TYPE.STATIC,FLAG_STATIC.BATTLE_MENU_FIGHT_OBJ,battle_menu_fight_gun);
+	Item_SetWeapon(item_empty_gun);
+	Item_SetArmor(item_cowboy_hat);
+	Item_Set(0, item_butterscotch_pie);
+	Item_Set(1, item_face_steak);
+	Item_Set(2, item_face_steak);
+	Item_Set(3, item_face_steak);
+	Item_Set(4, item_instant_noodles);
+	Item_Set(5, item_instant_noodles);
+	Item_Set(6, item_legendary_hero);
+	Item_Set(7, item_legendary_hero);
+
+
+}

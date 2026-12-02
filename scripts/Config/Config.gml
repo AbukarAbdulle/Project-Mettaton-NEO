@@ -1,0 +1,1 @@
+#macro TEST_ATTACK noone

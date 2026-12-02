@@ -1,0 +1,11 @@
+var l = battle_board.x - battle_board.left;
+var r = battle_board.x + battle_board.right;
+var t = battle_board.y - battle_board.up;
+var bt = battle_board.y + battle_board.down;
+var dir = choose(1, -1);
+var sx = (dir == 1) ? l - 10 : r + 10;
+var b = instance_create_depth(sx, random_range(t + 8, bt - 8), 0, bullet_neo);
+b.sprite_index = spr_neo_bullet_stream;
+b.hspeed = stream_speed * dir;
+b.damage = 25;
+alarm[1] = stream_gap;

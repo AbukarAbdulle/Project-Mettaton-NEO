@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"lift_stop",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"lift_stop",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

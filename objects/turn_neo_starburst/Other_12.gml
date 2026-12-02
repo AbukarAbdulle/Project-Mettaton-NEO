@@ -1,0 +1,1 @@
+instance_create_depth(battle_board.x, battle_board.y, 0, starburst_neo);

@@ -1,0 +1,12 @@
+event_inherited();
+opener = "I drew you a grid.{pause}{clear}Stand in the right&square and it&won't hurt.";
+Battle_SetTurnInfo(BATTLE_TURN.TIME, 560);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_LEFT, 100);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_RIGHT, 100);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_UP, 70);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_DOWN, 70);
+grid_warn = 45;
+grid_life = 100;
+grid_thick = 10;
+sweep_speed = 3;
+sweep_thick = 20;

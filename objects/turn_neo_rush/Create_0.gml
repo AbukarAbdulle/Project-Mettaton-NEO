@@ -1,0 +1,15 @@
+event_inherited();
+opener = "No intermission.&No breaks.{pause}{clear}No mercy.";
+Battle_SetTurnInfo(BATTLE_TURN.TIME, 480);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_LEFT, 75);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_RIGHT, 75);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_UP, 55);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_DOWN, 55);
+star_scale = 1.05;
+star_spin = 1.0;
+star_swap = 90;
+star_warn = 18;
+rain_gap = 16;
+rain_speed = 3.5;
+stream_gap = 22;
+stream_speed = 3;

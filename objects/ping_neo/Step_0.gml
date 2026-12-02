@@ -1,0 +1,1 @@
+image_alpha = ((alarm[0] div 4) mod 2 == 0) ? 1 : 0.3;

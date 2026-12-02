@@ -1,0 +1,14 @@
+event_inherited();
+opener = "Round and round&we go.{pause}{clear}Isn't the show&wonderful?";
+Battle_SetTurnInfo(BATTLE_TURN.TIME, 480);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_LEFT, 100);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_RIGHT, 100);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_UP, 70);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_DOWN, 70);
+star_scale = 1.2;
+star_spin = -0.7;
+arms = 2;
+turn_step = 9;
+shot_gap = 6;
+shot_speed = 2;
+angle = 0;

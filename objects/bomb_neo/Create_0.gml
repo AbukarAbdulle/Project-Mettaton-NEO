@@ -1,0 +1,12 @@
+depth = DEPTH_BATTLE.BULLET_OUTSIDE_LOW;
+image_xscale = 2;
+image_yscale = 2;
+target_x = x;
+target_y = y;
+spd = 3;
+fuse = 85;
+arrived = false;
+travel = 0;
+beam_dmg = 14;
+cross = true;
+shrapnel = 0;

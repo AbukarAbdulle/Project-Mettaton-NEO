@@ -1,0 +1,14 @@
+depth = DEPTH_BATTLE.BULLET;
+angle = 45;
+spin = 0;
+beam_col = 0;
+thick = 18;
+warn_t = 18;
+life = 90;
+active = false;
+damage = 35;
+swap_every = 0;
+turned = 0;
+moved = false;
+px = 0;
+py = 0;

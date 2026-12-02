@@ -1,0 +1,10 @@
+Dialog_Add("{voice 2}* Oh...{script `npc_flicker`}{sleep 15} an old star&  guest.");
+Dialog_Add("{voice 2}* {script `room_go_red`}OKAY, SORRY FOLKS!&* BUT THERE HAS BEEN A&  CHANGE OF PLAN.");
+Dialog_Add("{voice 2}* THE OLD PROGRAM'S BEEN&  CANCELLED!");
+Dialog_Add("{voice 2}* You can THANK our little&  friend here!");
+Dialog_Add("{voice 2}* BUT WE'VE GOT A FINALE&  THAT'LL DRIVE YOU WILD!");
+Dialog_Add("{voice 2}* {script `lift_start`}REAL ACTION!&* REAL DRAMA!&* {sleep 20}{script `npc_turn_red`}REAL BLOODSHED!");
+Dialog_Add("{voice 2}* ON OUR NEW SHOW...");
+Dialog_Add("{voice 2}* {script `lift_stop`}ATTACK OF THE KILLER&  ROBOT!");
+Dialog_Start();
+talked = true;

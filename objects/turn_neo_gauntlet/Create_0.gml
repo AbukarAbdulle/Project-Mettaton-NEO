@@ -1,0 +1,15 @@
+event_inherited();
+opener = "Four sides.&Four chances.{pause}{clear}One of me.";
+Battle_SetTurnInfo(BATTLE_TURN.TIME, 620);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_LEFT, 90);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_RIGHT, 90);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_UP, 65);
+Battle_SetTurnInfo(BATTLE_TURN.BOARD_DOWN, 65);
+side = 0;
+shot = 0;
+shots_per_side = 3;
+beam_gap = 32;
+warn = 18;
+beam_thick = 26;
+slash_count = 0;
+slash_gap = 25;

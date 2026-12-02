@@ -1,0 +1,14 @@
+event_inherited();
+dir_locked = true;
+res_override = true;
+talked = false;
+phase = 0;
+flicker = 0;
+base_x = x;
+cut = 0;
+music_vol = 1;
+step_timer = 0;
+last_px = 0;
+last_py = 0;
+red_t = 0;
+room_persistent = true;

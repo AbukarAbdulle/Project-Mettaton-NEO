@@ -1,0 +1,11 @@
+event_inherited();
+damage = 14;
+image_xscale = 1.6;
+image_yscale = 1.6;
+spin = 0.6;
+swap_time = 110;
+warn = 35;
+swap_t = swap_time;
+start_t = 45;
+active = false;
+image_alpha = 0.3;

@@ -1,0 +1,10 @@
+event_inherited();
+sprite_index = spr_mettaton_box_battle;
+form = -1;
+hp_max = 1;
+hp = hp_max;
+image_xscale = 2;
+image_yscale = 2;
+dying = false;
+die_t = 0;
+show_started = false;
