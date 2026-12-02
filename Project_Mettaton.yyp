@@ -1,6 +1,6 @@
 {
   "$GMProject":"v1",
-  "%Name":"Project_Mettaton_Empty_Template",
+  "%Name":"Project_Mettaton",
   "AudioGroups":[
     {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
   ],
@@ -132,7 +132,7 @@
   "MetaData":{
     "IDEVersion":"2026.1.0.27",
   },
-  "name":"Project_Mettaton_Empty_Template",
+  "name":"Project_Mettaton",
   "resources":[
     {"id":{"name":"font_crypt_of_tomorrow","path":"fonts/font_crypt_of_tomorrow/font_crypt_of_tomorrow.yy",},},
     {"id":{"name":"font_mars_needs_cunnilingus","path":"fonts/font_mars_needs_cunnilingus/font_mars_needs_cunnilingus.yy",},},
